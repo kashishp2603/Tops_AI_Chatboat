@@ -1,0 +1,220 @@
+/* Chat Message Bubble Styles — Clean Light Theme */
+
+.chat-msg-row {
+  display: flex;
+  gap: 10px;
+  max-width: 85%;
+  align-items: flex-start;
+}
+
+.msg-row-bot {
+  align-self: flex-start;
+}
+
+.msg-row-user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+/* Avatars */
+.avatar-bubble {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.bot-avatar {
+  background-color: var(--brand-blue-soft);
+  color: var(--brand-blue);
+  border: 1px solid var(--brand-blue-border);
+}
+
+.user-avatar {
+  background-color: var(--bg-muted);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-light);
+}
+
+/* Bubble Wrap */
+.msg-bubble-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.msg-bubble {
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 0.925rem;
+  line-height: 1.6;
+  word-break: break-word;
+}
+
+.bubble-bot {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-light);
+  color: var(--text-primary);
+  border-top-left-radius: 4px;
+}
+
+.bubble-user {
+  background-color: var(--brand-blue);
+  color: #ffffff;
+  border-top-right-radius: 4px;
+}
+
+/* Markdown typography */
+.msg-h3 {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 6px 0 6px 0;
+}
+
+.msg-h4 {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--brand-blue-dark);
+  margin: 6px 0 4px 0;
+}
+
+.msg-p {
+  margin: 3px 0;
+}
+
+.msg-li {
+  margin-left: 18px;
+  margin-top: 3px;
+  margin-bottom: 3px;
+}
+
+.msg-numbered-line {
+  margin: 4px 0;
+  font-weight: 500;
+}
+
+.msg-bold {
+  font-weight: 600;
+}
+
+.bubble-bot .msg-bold {
+  color: var(--text-primary);
+}
+
+.msg-code {
+  background-color: #e2e8f0;
+  color: #0f172a;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 0.84rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.bubble-user .msg-code {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+}
+
+.msg-spacing {
+  height: 6px;
+}
+
+/* Inline CTA Button */
+.msg-inline-cta {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-light);
+}
+
+.btn-msg-register {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--brand-blue);
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-msg-register:hover {
+  background-color: var(--brand-blue-dark);
+}
+
+/* Stripe Return Banners */
+.stripe-return-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border-radius: var(--radius-md);
+}
+
+.return-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.stripe-return-banner h5 {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+}
+
+.stripe-return-banner p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.return-success {
+  background-color: var(--success-bg);
+  border: 1px solid var(--success-border);
+  color: var(--success-text);
+}
+
+.return-cancel {
+  background-color: var(--warning-bg);
+  border: 1px solid var(--warning-border);
+  color: var(--warning-text);
+}
+
+/* Timestamps */
+.msg-time {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  padding: 0 2px;
+}
+
+.time-bot {
+  align-self: flex-start;
+}
+
+.time-user {
+  align-self: flex-end;
+}
+
+@media (max-width: 640px) {
+  .chat-msg-row {
+    max-width: 96%;
+  }
+
+  .msg-bubble {
+    padding: 11px 14px;
+    font-size: 0.89rem;
+  }
+}

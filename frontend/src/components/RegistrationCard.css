@@ -1,0 +1,198 @@
+/* In-Chat Registration Card — Light Theme */
+
+.inchat-reg-card {
+  background-color: #ffffff;
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  margin-top: 10px;
+  box-shadow: var(--shadow-sm);
+  max-width: 480px;
+  width: 100%;
+}
+
+.inchat-reg-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.inchat-reg-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.inchat-reg-sub {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.inchat-reg-close {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.inchat-reg-close:hover {
+  color: var(--text-primary);
+  background-color: var(--bg-muted);
+}
+
+.inchat-reg-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--error-bg);
+  border: 1px solid var(--error-border);
+  color: var(--error-text);
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  margin-bottom: 12px;
+}
+
+.inchat-reg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.inchat-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.inchat-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.inchat-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.req {
+  color: #dc2626;
+}
+
+.inchat-input-box {
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-sm);
+  padding: 0 10px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.inchat-input-box:focus-within {
+  border-color: var(--brand-blue);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.box-error {
+  border-color: #ef4444 !important;
+}
+
+.box-icon {
+  color: var(--text-muted);
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.box-field,
+.box-select {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 0.86rem;
+  padding: 8px 0;
+  width: 100%;
+  min-width: 0;
+}
+
+.box-select {
+  cursor: pointer;
+}
+
+.box-field::placeholder {
+  color: #94a3b8;
+}
+
+.inchat-error-msg {
+  font-size: 0.72rem;
+  color: #dc2626;
+}
+
+.inchat-btn-submit {
+  margin-top: 4px;
+  background-color: var(--brand-blue);
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.inchat-btn-submit:hover:not(:disabled) {
+  background-color: var(--brand-blue-dark);
+}
+
+.inchat-btn-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.submit-text-row,
+.submit-spinner-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 520px) {
+  .inchat-reg-card {
+    padding: 14px;
+  }
+
+  .inchat-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
