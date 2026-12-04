@@ -5,6 +5,7 @@ from pathlib import Path
 
 import requests
 from fastmcp import FastMCP
+import os
 
 
 # Project root folder
@@ -12,7 +13,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BASE_DIR))
 
 # Existing FastAPI backend
-BACKEND_URL = "http://127.0.0.1:8000"
+BACKEND_URL = os.getenv(
+    "BACKEND_URL",
+    "http://127.0.0.1:8000"
+).rstrip("/")
 
 # MCP Server
 mcp = FastMCP("TOPS Admission Assistant")
